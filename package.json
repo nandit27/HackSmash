@@ -1,0 +1,14 @@
+{
+  "name": "municipal-call-center-backend",
+  "version": "1.0.0",
+  "description": "AI-based multilingual call center system for municipal corporation",
+  "main": "src/server.js",
+  "scripts": {
+    "start": "node src/server.js",
+    "dev": "nodemon src/server.js",
+    "test": "jest"
+  },
+  "keywords": ["telephony", "ai", "call-center", "municipal"],
+  "author": "",
+  "license": "MIT"
+}
