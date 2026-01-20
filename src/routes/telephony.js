@@ -27,6 +27,26 @@ router.post(
 );
 
 /**
+ * POST /api/telephony/collect-complaint
+ * Prompts user to record their complaint
+ */
+router.post(
+  '/collect-complaint',
+  validateTwilioRequest,
+  telephonyController.collectComplaint
+);
+
+/**
+ * POST /api/telephony/process-recording
+ * Processes the recorded complaint
+ */
+router.post(
+  '/process-recording',
+  validateTwilioRequest,
+  telephonyController.processRecording
+);
+
+/**
  * POST /api/telephony/call-status
  * Webhook endpoint for call status updates
  * Configure this as the Status Callback URL in Twilio
