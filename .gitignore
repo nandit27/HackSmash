@@ -33,3 +33,17 @@ Thumbs.db
 dist/
 build/
 google-credentials.json
+node_modules/
+my_complaint_model/
+models/
+recordings/
+dist/
+build/
+.next/
+coverage/
+*.pt
+*.bin
+*.onnx
+*.h5
+.env
+.env.*
